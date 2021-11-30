@@ -5,7 +5,7 @@ You can rename certain Items certain Names to make them have custom texture
 
 Curretly available Texture:
 
-[Weapons]
+[Weapons](https://github.com/rafaelkamv/Final-Destinaton/wiki/Weapons#normal-melee-weapons)
 
 [Armour]
 
