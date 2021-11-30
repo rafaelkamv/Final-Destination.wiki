@@ -9,3 +9,11 @@ Creator:
 Contributors:
 - (maybe you could be the first)
 
+
+
+
+# How to Contribute
+
+Fore Information on how to Contribute
+
+You can refer to [This] page
