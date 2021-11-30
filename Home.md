@@ -16,4 +16,4 @@ Contributors:
 
 Fore Information on how to Contribute
 
-You can refer to [This](https://github.com/rafaelkamv/Final-Destinaton/wiki/Items#how-add-a-new-custom-texture) page
+You can refer to [This Page](https://github.com/rafaelkamv/Final-Destinaton/wiki/Items#how-add-a-new-custom-texture)
