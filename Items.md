@@ -23,7 +23,7 @@ More to come!
 
 
 
-## How add a new Custom Texture
+# How add a new Custom Texture
 
 First, download the Texturepack, after that Unzips the Zip file, now after you done that navigate through assets/minecraft/optifine/cit
 
